@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>قناص عملاء خرائط جوجل Pro | قاعدة بيانات عملاء الخليج بضغطة زر</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif; }
+    body { background: #f8fafc; color: #0f172a; line-height: 1.7; direction: rtl; text-align: right; }
+    
+    /* الهيدر */
+    header { background: #ffffff; border-bottom: 3px solid #059669; padding: 55px 20px 85px; text-align: center; }
+    .badge-top { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; padding: 6px 16px; border-radius: 20px; font-size: 14px; font-weight: bold; display: inline-block; margin-bottom: 18px; }
+    header h1 { font-size: 32px; color: #0f172a; max-width: 800px; margin: 0 auto 16px; line-height: 1.4; }
+    header p { font-size: 17px; color: #334155; max-width: 720px; margin: 0 auto 30px; }
+    
+    .cta-btn { background: #065f46; color: #ffffff; padding: 15px 36px; font-size: 17px; font-weight: bold; text-decoration: none; border-radius: 8px; display: inline-block; transition: background 0.2s; }
+    .cta-btn:hover { background: #047857; }
+    
+    .container { max-width: 1020px; margin: 0 auto; padding: 45px 20px; }
+    
+    /* صندوق الفيديو */
+    .video-box { background: #ffffff; padding: 16px; border-radius: 12px; border: 2px solid #059669; margin-top: -65px; box-shadow: 0 10px 25px rgba(6, 95, 70, 0.08); }
+    .video-placeholder { background: #ecfdf5; border: 1px dashed #059669; color: #065f46; height: 320px; border-radius: 8px; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 20px; text-align: center; }
+    
+    /* المميزات بنظام CSS Grid */
+    .section-title { text-align: center; font-size: 25px; margin-bottom: 35px; color: #0f172a; }
+    .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    .feature-card { background: #ffffff; padding: 24px; border-radius: 10px; border: 1px solid #e2e8f0; border-top: 4px solid #10b981; }
+    .feature-card h3 { font-size: 18px; margin-bottom: 10px; color: #065f46; }
+    .feature-card p { font-size: 15px; color: #475569; }
+
+    /* القطاعات المستهدفة */
+    .sectors-box { background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 12px; padding: 28px; margin-top: 40px; }
+    .sectors-box h3 { color: #065f46; font-size: 20px; margin-bottom: 12px; }
+    .sectors-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin-top: 15px; }
+    .sector-item { background: #ffffff; padding: 10px 14px; border-radius: 6px; border: 1px solid #a7f3d0; font-size: 15px; font-weight: bold; color: #1e293b; }
+
+    /* صندوق السعر */
+    .pricing-card { background: #ffffff; max-width: 480px; margin: 20px auto 0; padding: 35px 28px; border-radius: 14px; border: 2px solid #059669; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+    .offer-tag { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; padding: 5px 14px; border-radius: 20px; font-size: 14px; font-weight: bold; display: inline-block; }
+    .price-box { background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 10px; padding: 15px; margin: 20px 0; }
+    .price { font-size: 40px; font-weight: bold; color: #065f46; line-height: 1.2; }
+    .price-sub { font-size: 15px; color: #334155; margin-top: 5px; font-weight: bold; }
+    
+    .pricing-list { list-style: none; text-align: right; margin: 20px 0 25px; font-size: 16px; color: #1e293b; }
+    .pricing-list li { padding: 10px 0; border-bottom: 1px solid #f1f5f9; }
+    
+    .wa-order-btn { background: #15803d; color: #ffffff; padding: 16px 24px; font-size: 17px; font-weight: bold; text-decoration: none; border-radius: 8px; display: block; width: 100%; text-align: center; transition: background 0.2s; }
+    .wa-order-btn:hover { background: #166534; }
+
+    footer { background: #ffffff; border-top: 1px solid #e2e8f0; color: #475569; text-align: center; padding: 25px; font-size: 14px; margin-top: 40px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="badge-top">🇸🇦 🇦🇪 🇰🇼 🇶🇦 🇧🇭 🇴🇲 مخصص لأسواق الخليج العربي</div>
+    <h1>اسحب آلاف العملاء المستهدفين وأرقام الواتساب من خرائط جوجل بضغطة زر واحدة</h1>
+    <p>وفر ساعات من البحث اليدوي الممل، وابنِ قاعدة بيانات متكاملة لأصحاب العقارات، الشركات، المصانع، المطاعم، العيادات، والمكاتب الهندسية والتجارية لتسويق خدماتك ومنتجاتك لهم مباشرة.</p>
+    <a href="#order" class="cta-btn">احصل على نسختك الآن (تفعيل فوري)</a>
+  </header>
+
+  <div class="container">
+    <div class="video-box">
+      <div class="video-placeholder">
+        <h2 style="font-size: 20px; margin-bottom: 10px;">شاهد الأداة وهي تستخرج 100 عميل في 15 ثانية</h2>
+        <p style="font-size: 15px; color: #334155;">(ضع هنا كود تضمين فيديو يوتيوب أو الفيديو التعريفي بعد رفعه)</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <h2 class="section-title">مميزات مصممة لمضاعفة مبيعاتك في الخليج</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <h3>تمرير وسحب تلقائي سريع</h3>
+        <p>ابحث عن أي نشاط تجاري في الرياض، دبي، الكويت، الدوحة، أو المنامة، وستقوم الأداة بالتمرير التلقائي وجمع البيانات دون أي تدخل يدوي.</p>
+      </div>
+      <div class="feature-card">
+        <h3>تصنيف الفرص الذهبية</h3>
+        <p>فلترة ذكية تفصل لك المنشآت التي لا تمتلك موقعاً إلكترونياً عن غيرها؛ لتقدم لها عروضك في التسويق، التصميم، التوريد، أو الاستشارات.</p>
+      </div>
+      <div class="feature-card">
+        <h3>تواصل واتساب وتصدير فوري</h3>
+        <p>تنسيق تلقائي لمفاتيح دول الخليج الست مع زر مراسلة واتساب بضغطة واحدة بجانب كل نشاط، بالإضافة إلى ملف Excel وتقرير مقروء.</p>
+      </div>
+    </div>
+
+    <div class="sectors-box">
+      <h3>من يستفيد من هذه الأداة؟</h3>
+      <p style="font-size: 15px; color: #334155;">الأداة تعمل مع أي نشاط مسجل على خرائط جوجل في ثوانٍ معدودة، وتخدم بقوة:</p>
+      <div class="sectors-grid">
+        <div class="sector-item">الوسطاء وشركات العقارات</div>
+        <div class="sector-item">وكالات التسويق والمبيعات</div>
+        <div class="sector-item">الموردون وتجار الجملة</div>
+        <div class="sector-item">شركات المقاولات والهندسة</div>
+        <div class="sector-item">مطورو المواقع والبرمجيات</div>
+        <div class="sector-item">المراكز الطبية والتجارية</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container" id="order">
+    <div class="pricing-card">
+      <span class="offer-tag">عرض الإطلاق لفترة محدودة</span>
+      <h2 style="margin-top: 15px; font-size: 22px; color: #0f172a;">رخصة استخدام كاملة مدى الحياة</h2>
+      
+      <div class="price-box">
+        <div class="price">299 ريال / درهم</div>
+        <div class="price-sub">أو ما يعادلها بالدينار الكويتي والبحريني والريال القطري (دفع لمرة واحدة)</div>
+      </div>
+
+      <ul class="pricing-list">
+        <li>✓ إضافة كروم كاملة + كود تفعيل خاص بك</li>
+        <li>✓ دعم تلقائي لمفاتيح واتساب جميع دول الخليج</li>
+        <li>✓ سحب غير محدود للعملاء والبيانات</li>
+        <li>✓ تقرير HTML تفاعلي + تصدير Excel (CSV)</li>
+        <li>✓ دليل تشغيل مصور خطوة بخطوة</li>
+      </ul>
+
+      <!-- استبدل 966500000000 برقم واتسابك بالمفتاح الدولي -->
+      <a href="https://wa.meً، أرغب في شراء رخصة أداة قناص عملاء خرائط جوجل Pro بسعر 299 ريال/درهم" target="_blank" class="wa-order-btn">اطلب نسختك الآن عبر واتساب</a>
+    </div>
+  </div>
+
+  <footer>
+    جميع الحقوق محفوظة © 2026 — قناص عملاء خرائط جوجل Pro
+  </footer>
+
+</body>
+</html>
